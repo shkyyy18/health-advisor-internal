@@ -43,6 +43,7 @@
     "tests/test_windows_launchers.py": "c09f6e0b266970bb36f73e4563c8689f843002a43bd9ec24e20857bc9667a6d7",
     "tests/test_workout_authority.py": "b95ea1a7cd346f49182e1678f19555d0faae7c9438b516654443a875b9978286",
     "tests/test_xiaomi_login.py": "d6f665a7f23db1bc499e5fcfe27bb504112eba1ee5497c627596d65d739cd0f1",
-    "tests/test_xiaomi_sync.py": "de966a16904c91c6d39e396a0628a38915113f880ce94c4a4a9400df18da8241"
+    "tests/test_xiaomi_sync.py": "de966a16904c91c6d39e396a0628a38915113f880ce94c4a4a9400df18da8241",
+    "app/static/index.html": "e7a5800609ed8370110204d69cc2d2b4c7101f25e659787221d75ee57ecd07b8"
   }
 }
